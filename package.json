@@ -1,0 +1,29 @@
+{
+  "name": "chicago-parking-map",
+  "version": "1.0.0",
+  "description": "Interactive map of active Chicago parking permit zones",
+  "homepage": "https://moshe-rubin.com/chicago-parking-map/",
+  "bugs": {
+    "url": "https://github.com/moshemoshe137/chicago-parking-map/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moshemoshe137/chicago-parking-map.git"
+  },
+  "license": "MIT",
+  "author": "Moshe Rubin",
+  "type": "commonjs",
+  "main": "public/index.html",
+  "scripts": {
+    "test": "python -m pre_commit run --all-files",
+    "validate": "node scripts/validate-map-html.js"
+  },
+  "devDependencies": {
+    "@eslint/css": "^1.1.0",
+    "@eslint/js": "^9.35.0",
+    "@eslint/json": "^1.2.0",
+    "eslint": "^9.35.0",
+    "globals": "^17.4.0",
+    "prettier": "^3.8.1"
+  }
+}

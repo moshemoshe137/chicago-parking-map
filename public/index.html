@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chicago Parking Permit Zones</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <aside>
+        <h1>Chicago parking permit zones</h1>
+        <p class="dek">
+          Street segments matched from Chicago's active permit-zone address file to
+          Chicago street-centerline geometry.
+        </p>
+        <p class="status" id="status">Loading public map data...</p>
+
+        <div class="stats">
+          <div class="stat">
+            <strong id="visible-count">0</strong>
+            <span>visible segments</span>
+          </div>
+          <div class="stat">
+            <strong id="zone-count">0</strong>
+            <span>permit zones</span>
+          </div>
+          <div class="stat">
+            <strong id="matched-count">0</strong>
+            <span>matched rows</span>
+          </div>
+          <div class="stat">
+            <strong id="fallback-count">0</strong>
+            <span>fallback rows</span>
+          </div>
+          <div class="stat">
+            <strong id="unmatched-count">0</strong>
+            <span>unmatched rows</span>
+          </div>
+        </div>
+
+        <label for="zone">Zone</label>
+        <select id="zone" disabled>
+          <option value="">All zones</option>
+        </select>
+
+        <label for="ward">Ward</label>
+        <select id="ward" disabled>
+          <option value="">All wards</option>
+        </select>
+
+        <label for="buffer">Buffer</label>
+        <select id="buffer" disabled>
+          <option value="">All</option>
+          <option value="Y">Buffer only</option>
+          <option value="N">Non-buffer only</option>
+        </select>
+
+        <label for="search">Street search</label>
+        <input id="search" type="search" placeholder="Example: Kenmore" disabled />
+
+        <p class="hint">
+          Click any highlighted segment for its zone, address range, ward, and source
+          row. Public data is fetched from the City of Chicago and the Chicago
+          street-centerline repository.
+        </p>
+      </aside>
+      <section id="map" aria-label="Interactive Chicago parking-zone map"></section>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="map.js"></script>
+  </body>
+</html>

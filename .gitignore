@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Logs and local env
+*.log
+.env
+.env.*
+!.env.example
+
+# Build and cache output
+dist/
+build/
+coverage/
+.cache/
+.parcel-cache/
+
+# Editors
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Operating systems
+.DS_Store
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
