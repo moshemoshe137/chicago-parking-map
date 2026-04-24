@@ -18,15 +18,6 @@ export default defineConfig([
     },
   },
   {
-    files: ["scripts/**/*.js"],
-    plugins: { js },
-    extends: ["js/recommended"],
-    languageOptions: {
-      globals: globals.node,
-      sourceType: "commonjs",
-    },
-  },
-  {
     files: ["*.mjs"],
     languageOptions: {
       sourceType: "module",

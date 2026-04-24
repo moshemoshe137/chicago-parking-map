@@ -15,8 +15,7 @@
   "type": "commonjs",
   "main": "public/index.html",
   "scripts": {
-    "test": "python -m pre_commit run --all-files",
-    "validate": "node scripts/validate-map-html.js"
+    "test": "python -m pre_commit run --all-files"
   },
   "devDependencies": {
     "@eslint/css": "^1.1.0",
